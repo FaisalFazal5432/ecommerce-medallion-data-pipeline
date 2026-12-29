@@ -207,4 +207,8 @@ Completed:
 
 ## Author
 
-Data Engineering Portfolio Project
+Faisal Fazal
+
+GitHub: @FaisalFazal5432
+
+Project: E-Commerce Medallion Data Pipeline
